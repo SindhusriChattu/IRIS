@@ -5,10 +5,7 @@ import pandas as pd
 # Load model
 import pickle
 
-with open(
-    r"C:\Users\ch.sindhu sri\OneDrive\Pictures\Documents\OneDrive\Desktop\ML FLow\mlruns\6\models\m-281fdddee9c7438a822fe50498265172\artifacts\model.pkl",
-    "rb"
-) as f:
+with open(r"model.pkl","rb") as f:
     model = pickle.load(f)
 # with open(r"C:\Users\ch.sindhu sri\OneDrive\Pictures\Documents\OneDrive\Desktop\ML FLow\mlruns\6\models\m-281fdddee9c7438a822fe50498265172\artifacts\model.pkl") as f:
 #     model = pickle.load(f)
